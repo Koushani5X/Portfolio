@@ -1,0 +1,261 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+@import "tailwindcss";
+
+/* =========================================
+   DARK THEME
+========================================= */
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color-scheme: dark;
+
+  --bg-primary: #111B24;
+  --bg-secondary: #17242F;
+  --bg-card: #1C2B37;
+  --bg-card-hover: #243746;
+
+  --text-primary: #F2F0EA;
+  --text-secondary: #B9C2C9;
+  --text-muted: #8999A5;
+
+  /* Main accent: Orange */
+  --accent: #E87932;
+  --accent-hover: #F3944F;
+
+  /* Secondary accents: Yellow and blue */
+  --accent-secondary: #F2C14E;
+  --interactive: #F2C14E;
+  --interactive-blue: #75A6D8;
+
+  --border-color: rgba(210, 222, 231, 0.13);
+  --navbar-bg: rgba(17, 27, 36, 0.88);
+  --shadow-color: rgba(0, 0, 0, 0.25);
+
+  --selection-bg: #365775;
+  --selection-text: #FFFFFF;
+
+  --surface-gradient: linear-gradient(145deg, #1C2B37, #17242F);
+  --page-glow-blue: rgba(91, 139, 183, 0.09);
+  --page-glow-gold: rgba(217, 182, 107, 0.055);
+}
+
+/* =========================================
+   LIGHT THEME
+========================================= */
+
+body.light-mode {
+  color-scheme: light;
+
+  --bg-primary: #EEECE5;
+  --bg-secondary: #E5E3DB;
+  --bg-card: #FAF9F5;
+  --bg-card-hover: #F1EFE8;
+
+  --text-primary: #26343F;
+  --text-secondary: #596873;
+  --text-muted: #849099;
+
+  /* Main accent: Burnt orange */
+  --accent: #B85C2A;
+  --accent-hover: #963F1D;
+
+  /* Secondary accents: Gold and blue */
+  --accent-secondary: #C49A42;
+  --interactive: #A77F36;
+  --interactive-blue: #315F91;
+
+  --border-color: rgba(48, 64, 76, 0.15);
+  --navbar-bg: rgba(238, 236, 229, 0.91);
+  --shadow-color: rgba(41, 51, 57, 0.10);
+
+  --selection-bg: #D6DFE7;
+  --selection-text: #26343F;
+
+  --surface-gradient: linear-gradient(145deg, #FFFFFF, #F5F3EC);
+  --page-glow-blue: rgba(49, 95, 145, 0.075);
+  --page-glow-gold: rgba(177, 138, 70, 0.065);
+}
+
+/* =========================================
+   GLOBAL BASE
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+
+  background-color: var(--bg-primary);
+  background-image:
+    radial-gradient(
+      ellipse at 85% 8%,
+      var(--page-glow-blue),
+      transparent 35%
+    ),
+    radial-gradient(
+      ellipse at 8% 55%,
+      var(--page-glow-gold),
+      transparent 30%
+    );
+
+  background-attachment: fixed;
+  color: var(--text-primary);
+  font-family: 'DM Sans', sans-serif;
+
+  transition:
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
+#root {
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+
+  transition:
+    background-color 0.4s ease,
+    color 0.4s ease;
+}
+
+/* =========================================
+   TYPOGRAPHY
+========================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Manrope', sans-serif;
+  color: var(--text-primary);
+}
+
+.eyebrow {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.section-heading {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1.12;
+  color: var(--text-primary);
+}
+
+.body-copy {
+  color: var(--text-secondary);
+  line-height: 1.85;
+}
+
+/* =========================================
+   SURFACES AND BORDERS
+========================================= */
+
+.page-divider {
+  border-color: var(--border-color);
+}
+
+/* =========================================
+   YELLOW CUSTOM CURSOR
+========================================= */
+
+a,
+button,
+[role="button"],
+input[type="submit"],
+input[type="button"],
+select,
+summary {
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cpath d='M7 3 L7 24 L12 19 L16 29 L20 27 L16 17 L24 17 Z' fill='%23FACC15' stroke='%23080808' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/svg%3E") 7 3, pointer;
+}
+
+button {
+  font: inherit;
+}
+
+/* =========================================
+   SELECTION
+========================================= */
+
+::selection {
+  background: var(--selection-bg);
+  color: var(--selection-text);
+}
+
+/* =========================================
+   INTERACTIONS
+========================================= */
+
+a,
+button,
+[role="button"],
+input,
+textarea,
+select {
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* =========================================
+   THEME TRANSITIONS
+========================================= */
+
+body,
+#root,
+header,
+main,
+section,
+article,
+nav,
+footer,
+aside,
+button,
+a,
+input,
+textarea {
+  transition:
+    background-color 0.4s ease,
+    border-color 0.4s ease,
+    color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+:focus-visible {
+  outline: 2px solid var(--interactive);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

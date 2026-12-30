@@ -1,0 +1,298 @@
+
+/* =========================================
+   PROJECTS — DARK THEME
+========================================= */
+
+.projects-page {
+  --projects-bg: #08090b;
+  --projects-card: rgba(255, 255, 255, 0.025);
+  --projects-card-hover: rgba(255, 255, 255, 0.055);
+  --projects-text: #f5f0e8;
+  --projects-secondary: #c8c5c2;
+  --projects-muted: #92908d;
+  --projects-accent: #f4770b;
+  --projects-border: rgba(255, 255, 255, 0.13);
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: var(--projects-text);
+  background: var(--projects-bg);
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+/* Botanical decorations */
+
+.projects-page::before,
+.projects-page::after {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  z-index: -2;
+  width: 220px;
+  pointer-events: none;
+  opacity: 0.15;
+  background-repeat: repeat-y;
+  background-size: 220px 420px;
+}
+
+.projects-page::before {
+  left: 0;
+  background-position: left top;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='420' viewBox='0 0 220 420'%3E%3Cg fill='%23949b91' fill-opacity='.55' stroke='%23949b91' stroke-opacity='.45' stroke-width='1'%3E%3Cpath d='M-20 390 Q90 250 80 20' fill='none' stroke-width='3'/%3E%3Cpath d='M30 300 Q-10 240 5 210 Q48 226 30 300Z'/%3E%3Cpath d='M42 260 Q90 230 104 190 Q54 190 42 260Z'/%3E%3Cpath d='M50 190 Q8 160 20 125 Q62 142 50 190Z'/%3E%3Cpath d='M68 145 Q112 115 115 80 Q72 90 68 145Z'/%3E%3Cpath d='M20 350 Q65 325 75 295 Q28 298 20 350Z'/%3E%3Cpath d='M80 80 Q35 65 38 30 Q82 35 80 80Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.projects-page::after {
+  right: 0;
+  transform: scaleX(-1);
+  background-position: right top;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='420' viewBox='0 0 220 420'%3E%3Cg fill='%23949b91' fill-opacity='.55' stroke='%23949b91' stroke-opacity='.45' stroke-width='1'%3E%3Cpath d='M-20 390 Q90 250 80 20' fill='none' stroke-width='3'/%3E%3Cpath d='M30 300 Q-10 240 5 210 Q48 226 30 300Z'/%3E%3Cpath d='M42 260 Q90 230 104 190 Q54 190 42 260Z'/%3E%3Cpath d='M50 190 Q8 160 20 125 Q62 142 50 190Z'/%3E%3Cpath d='M68 145 Q112 115 115 80 Q72 90 68 145Z'/%3E%3Cpath d='M20 350 Q65 325 75 295 Q28 298 20 350Z'/%3E%3Cpath d='M80 80 Q35 65 38 30 Q82 35 80 80Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* K watermark */
+
+.projects-watermark {
+  position: absolute;
+  z-index: -1;
+  top: 30px;
+  right: 5%;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(25rem, 48vw, 47rem);
+  font-weight: 800;
+  line-height: 0.9;
+  color: rgba(255, 255, 255, 0.035);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Orange diagonal stripes */
+
+.projects-stripes {
+  position: absolute;
+  z-index: -1;
+  top: -100px;
+  right: -130px;
+  width: 310px;
+  height: 950px;
+  transform: rotate(29deg);
+  pointer-events: none;
+  opacity: 0.75;
+  background: linear-gradient(
+    90deg,
+    transparent 0 35%,
+    rgba(244, 119, 11, 0.08) 35% 51%,
+    transparent 51% 60%,
+    rgba(244, 119, 11, 0.7) 60% 73%,
+    transparent 73%
+  );
+}
+
+.projects-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* Typography */
+
+.projects-eyebrow {
+  color: var(--projects-accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+}
+
+.projects-title {
+  color: var(--projects-text);
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 1.15;
+}
+
+.projects-title span {
+  color: var(--projects-accent);
+}
+
+.projects-copy {
+  color: var(--projects-secondary);
+  line-height: 1.85;
+}
+
+/* Project cards */
+
+.project-card {
+  border-color: var(--projects-border);
+  background: var(--projects-card);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  background: var(--projects-card-hover);
+  border-color: rgba(244, 119, 11, 0.4);
+  transform: translateY(-4px);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.2);
+}
+
+.project-number {
+  color: var(--projects-accent);
+}
+
+.project-category {
+  color: var(--projects-muted);
+}
+
+.project-icon {
+  color: var(--projects-accent);
+  border-color: var(--projects-border);
+  background: rgba(244, 119, 11, 0.06);
+}
+
+.project-heading {
+  color: var(--projects-text);
+}
+
+.project-label {
+  color: var(--projects-accent);
+  letter-spacing: 0.12em;
+}
+
+.project-feature {
+  color: var(--projects-secondary);
+}
+
+.project-dot {
+  background: var(--projects-accent);
+}
+
+.project-tech {
+  color: var(--projects-secondary);
+  border-color: var(--projects-border);
+  background: rgba(255, 255, 255, 0.025);
+  transition: all 0.25s ease;
+}
+
+.project-tech:hover {
+  color: var(--projects-accent);
+  border-color: var(--projects-accent);
+  background: rgba(244, 119, 11, 0.07);
+}
+
+.project-link {
+  color: var(--projects-text);
+  border-color: var(--projects-border);
+  background: rgba(255, 255, 255, 0.025);
+  transition: all 0.25s ease;
+}
+
+.project-link:hover {
+  color: var(--projects-accent);
+  border-color: var(--projects-accent);
+  background: rgba(244, 119, 11, 0.07);
+  transform: translateY(-2px);
+}
+
+.projects-more {
+  border-color: var(--projects-border);
+}
+
+/* =========================================
+   PROJECTS — LIGHT THEME
+========================================= */
+
+body.light-mode .projects-page {
+  --projects-bg: #fff0df;
+  --projects-card: rgba(255, 255, 255, 0.48);
+  --projects-card-hover: rgba(255, 255, 255, 0.78);
+  --projects-text: #17191d;
+  --projects-secondary: #55504b;
+  --projects-muted: #8c8177;
+  --projects-accent: #ed7009;
+  --projects-border: rgba(75, 54, 37, 0.18);
+
+  background: var(--projects-bg);
+  color: var(--projects-text);
+}
+
+body.light-mode .projects-page::before,
+body.light-mode .projects-page::after {
+  opacity: 0.34;
+  filter: sepia(0.25);
+}
+
+body.light-mode .projects-watermark {
+  color: rgba(109, 82, 59, 0.075);
+}
+
+body.light-mode .projects-stripes {
+  opacity: 0.55;
+  background: linear-gradient(
+    90deg,
+    transparent 0 35%,
+    rgba(237, 112, 9, 0.09) 35% 51%,
+    transparent 51% 60%,
+    rgba(237, 112, 9, 0.65) 60% 73%,
+    transparent 73%
+  );
+}
+
+body.light-mode .project-icon {
+  background: rgba(237, 112, 9, 0.07);
+}
+
+body.light-mode .project-card {
+  box-shadow: 0 12px 35px rgba(90, 62, 36, 0.07);
+}
+
+body.light-mode .project-card:hover {
+  box-shadow: 0 18px 45px rgba(90, 62, 36, 0.13);
+}
+
+body.light-mode .project-tech,
+body.light-mode .project-link {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+body.light-mode .project-tech:hover,
+body.light-mode .project-link:hover {
+  background: rgba(237, 112, 9, 0.07);
+}
+
+/* Responsive adjustments */
+
+@media (max-width: 768px) {
+  .projects-watermark {
+    top: 80px;
+    right: -45px;
+    font-size: 23rem;
+  }
+
+  .projects-stripes {
+    right: -220px;
+    opacity: 0.35;
+  }
+
+  .projects-page::before,
+  .projects-page::after {
+    width: 140px;
+    background-size: 140px 300px;
+  }
+
+  .project-card {
+    padding: 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .projects-page,
+  .projects-page * {
+    transition: none !important;
+  }
+}

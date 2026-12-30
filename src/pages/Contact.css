@@ -1,0 +1,301 @@
+
+/* =========================================
+   CONTACT — DARK THEME
+========================================= */
+
+.contact-page {
+  --contact-bg: #08090b;
+  --contact-card: rgba(255, 255, 255, 0.025);
+  --contact-card-hover: rgba(255, 255, 255, 0.055);
+  --contact-text: #f5f0e8;
+  --contact-secondary: #c8c5c2;
+  --contact-muted: #92908d;
+  --contact-accent: #f4770b;
+  --contact-border: rgba(255, 255, 255, 0.13);
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: var(--contact-text);
+  background: var(--contact-bg);
+  transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+/* Botanical decorations */
+
+.contact-page::before,
+.contact-page::after {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  z-index: -2;
+  width: 220px;
+  pointer-events: none;
+  opacity: 0.15;
+  background-repeat: repeat-y;
+  background-size: 220px 420px;
+}
+
+.contact-page::before {
+  left: 0;
+  background-position: left top;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='420' viewBox='0 0 220 420'%3E%3Cg fill='%23949b91' fill-opacity='.55' stroke='%23949b91' stroke-opacity='.45' stroke-width='1'%3E%3Cpath d='M-20 390 Q90 250 80 20' fill='none' stroke-width='3'/%3E%3Cpath d='M30 300 Q-10 240 5 210 Q48 226 30 300Z'/%3E%3Cpath d='M42 260 Q90 230 104 190 Q54 190 42 260Z'/%3E%3Cpath d='M50 190 Q8 160 20 125 Q62 142 50 190Z'/%3E%3Cpath d='M68 145 Q112 115 115 80 Q72 90 68 145Z'/%3E%3Cpath d='M20 350 Q65 325 75 295 Q28 298 20 350Z'/%3E%3Cpath d='M80 80 Q35 65 38 30 Q82 35 80 80Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.contact-page::after {
+  right: 0;
+  transform: scaleX(-1);
+  background-position: right top;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='420' viewBox='0 0 220 420'%3E%3Cg fill='%23949b91' fill-opacity='.55' stroke='%23949b91' stroke-opacity='.45' stroke-width='1'%3E%3Cpath d='M-20 390 Q90 250 80 20' fill='none' stroke-width='3'/%3E%3Cpath d='M30 300 Q-10 240 5 210 Q48 226 30 300Z'/%3E%3Cpath d='M42 260 Q90 230 104 190 Q54 190 42 260Z'/%3E%3Cpath d='M50 190 Q8 160 20 125 Q62 142 50 190Z'/%3E%3Cpath d='M68 145 Q112 115 115 80 Q72 90 68 145Z'/%3E%3Cpath d='M20 350 Q65 325 75 295 Q28 298 20 350Z'/%3E%3Cpath d='M80 80 Q35 65 38 30 Q82 35 80 80Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* K watermark */
+
+.contact-watermark {
+  position: absolute;
+  z-index: -1;
+  top: 30px;
+  right: 5%;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(25rem, 48vw, 47rem);
+  font-weight: 800;
+  line-height: 0.9;
+  color: rgba(255, 255, 255, 0.035);
+  pointer-events: none;
+  user-select: none;
+}
+
+/* Diagonal orange stripes */
+
+.contact-stripes {
+  position: absolute;
+  z-index: -1;
+  top: -100px;
+  right: -130px;
+  width: 310px;
+  height: 950px;
+  transform: rotate(29deg);
+  pointer-events: none;
+  opacity: 0.75;
+  background: linear-gradient(
+    90deg,
+    transparent 0 35%,
+    rgba(244, 119, 11, 0.08) 35% 51%,
+    transparent 51% 60%,
+    rgba(244, 119, 11, 0.7) 60% 73%,
+    transparent 73%
+  );
+}
+
+.contact-content {
+  position: relative;
+  z-index: 1;
+}
+
+/* Typography */
+
+.contact-eyebrow {
+  color: var(--contact-accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.25em;
+}
+
+.contact-title {
+  color: var(--contact-text);
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 1.15;
+}
+
+.contact-title span {
+  color: var(--contact-accent);
+}
+
+.contact-copy {
+  color: var(--contact-secondary);
+  line-height: 1.85;
+}
+
+.contact-heading {
+  color: var(--contact-text);
+}
+
+.contact-muted {
+  color: var(--contact-muted);
+}
+
+/* Email card */
+
+.contact-card {
+  border-color: var(--contact-border);
+  background: var(--contact-card);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+  transition: all 0.3s ease;
+}
+
+.contact-card:hover {
+  border-color: rgba(244, 119, 11, 0.4);
+  background: var(--contact-card-hover);
+  transform: translateY(-3px);
+}
+
+.contact-icon {
+  color: var(--contact-accent);
+  border-color: var(--contact-border);
+  background: rgba(244, 119, 11, 0.06);
+}
+
+.contact-email {
+  color: var(--contact-accent);
+  transition: color 0.25s ease;
+}
+
+.contact-email:hover {
+  color: #ff9a3d;
+}
+
+/* Opportunities */
+
+.contact-opportunity {
+  color: var(--contact-text);
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.contact-opportunity:hover {
+  color: var(--contact-accent);
+  transform: translateX(6px);
+}
+
+/* Social profiles */
+
+.contact-profile {
+  border-color: var(--contact-border);
+  background: var(--contact-card);
+  transition: all 0.3s ease;
+}
+
+.contact-profile:hover {
+  border-color: var(--contact-accent);
+  background: var(--contact-card-hover);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.contact-profile-icon {
+  color: var(--contact-accent);
+  border-color: var(--contact-border);
+  background: rgba(244, 119, 11, 0.06);
+  transition: all 0.3s ease;
+}
+
+.contact-profile:hover .contact-profile-icon {
+  border-color: var(--contact-accent);
+  background: rgba(244, 119, 11, 0.12);
+}
+
+.contact-external {
+  color: var(--contact-muted);
+}
+
+.contact-profile:hover .contact-external {
+  color: var(--contact-accent);
+  transform: translate(2px, -2px);
+}
+
+/* Footer */
+
+.contact-footer {
+  border-color: var(--contact-border);
+}
+
+.contact-footer-text {
+  color: var(--contact-secondary);
+}
+
+/* =========================================
+   CONTACT — LIGHT THEME
+========================================= */
+
+body.light-mode .contact-page {
+  --contact-bg: #fff0df;
+  --contact-card: rgba(255, 255, 255, 0.48);
+  --contact-card-hover: rgba(255, 255, 255, 0.78);
+  --contact-text: #17191d;
+  --contact-secondary: #55504b;
+  --contact-muted: #8c8177;
+  --contact-accent: #ed7009;
+  --contact-border: rgba(75, 54, 37, 0.18);
+
+  background: var(--contact-bg);
+  color: var(--contact-text);
+}
+
+body.light-mode .contact-page::before,
+body.light-mode .contact-page::after {
+  opacity: 0.34;
+  filter: sepia(0.25);
+}
+
+body.light-mode .contact-watermark {
+  color: rgba(109, 82, 59, 0.075);
+}
+
+body.light-mode .contact-stripes {
+  opacity: 0.55;
+  background: linear-gradient(
+    90deg,
+    transparent 0 35%,
+    rgba(237, 112, 9, 0.09) 35% 51%,
+    transparent 51% 60%,
+    rgba(237, 112, 9, 0.65) 60% 73%,
+    transparent 73%
+  );
+}
+
+body.light-mode .contact-card,
+body.light-mode .contact-profile {
+  box-shadow: 0 12px 35px rgba(90, 62, 36, 0.07);
+}
+
+body.light-mode .contact-card:hover,
+body.light-mode .contact-profile:hover {
+  box-shadow: 0 18px 40px rgba(90, 62, 36, 0.13);
+}
+
+body.light-mode .contact-icon,
+body.light-mode .contact-profile-icon {
+  background: rgba(237, 112, 9, 0.07);
+}
+
+/* Responsive adjustments */
+
+@media (max-width: 768px) {
+  .contact-watermark {
+    top: 80px;
+    right: -45px;
+    font-size: 23rem;
+  }
+
+  .contact-stripes {
+    right: -220px;
+    opacity: 0.35;
+  }
+
+  .contact-page::before,
+  .contact-page::after {
+    width: 140px;
+    background-size: 140px 300px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-page,
+  .contact-page * {
+    transition: none !important;
+  }
+}

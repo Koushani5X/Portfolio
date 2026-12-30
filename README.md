@@ -1,16 +1,11 @@
 # Koushani Halder | Personal Portfolio
 
-\<p align="center">   \*\*Computer Science Engineering Student | Aspiring Software Developer\*\*
+**Computer Science Engineering Student | Software Development | Technology**
 
-A personal space showcasing my background, technical skills, projects and journey in technology.
+A collection of projects, technical work, and ideas exploring the design and development of software.
+Focused on software engineering, practical problem-solving, and building technology-driven applications.
 
-\</p>
-
-\<p align="center">
-&#x20; [Live Portfolio]\(ADD_YOUR_VERCEL_URL) ·
-&#x20; [GitHub]\([https://github.com/Koushani5X](https://github.com/Koushani5X)) ·
-&#x20; [LinkedIn]\([https://www.linkedin.com/in/koushani-halder-483ba93b8](https://www.linkedin.com/in/koushani-halder-483ba93b8))
-\</p>
+[GitHub](https://github.com/Koushani5X) · [LinkedIn](https://www.linkedin.com/in/koushani-halder-483ba93b8)
 
 ---
 
@@ -44,7 +39,10 @@ The portfolio brings together my background, technical skills, academic credenti
 
 The portfolio is developed using the following technologies:
 
-\<p>   \<img src="[https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=flat-square\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white](https://img.shields.io/badge/Vite-646CFF?style=flat-square\&logo=vite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square\&logo=tailwindcss\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white](https://img.shields.io/badge/React_Router-CA4245?style=flat-square\&logo=reactrouter\&logoColor=white)" /> \</p>
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 **Additional Libraries**
 
@@ -116,13 +114,13 @@ Follow the instructions below to run the project on your local machine.
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/Koushani5X/REPOSITORY-NAME.git
+git clone https://github.com/Koushani5X/koushani-portfolio.git
 ```
 
 **2. Navigate to the project directory**
 
 ```bash
-cd REPOSITORY-NAME
+cd koushani-portfolio
 ```
 
 **3. Install dependencies**
@@ -147,20 +145,16 @@ http://localhost:5173/
 
 ### Available Commands
 
-| Command           | Description                           |
-| ----------------- | ------------------------------------- |
-| `npm run dev`     | Starts the development server         |
-| `npm run build`   | Creates the production build          |
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the development server |
+| `npm run build` | Creates the production build |
 | `npm run preview` | Previews the production build locally |
-| `npm run lint`    | Runs ESLint checks                    |
+| `npm run lint` | Runs ESLint checks |
 
 ## 🌍 Deployment
 
 The portfolio is deployed using **Vercel**.
-
-The production website can be accessed here:
-
-[**Visit My Portfolio**](ADD_YOUR_VERCEL_URL)
 
 ## 🤝 Connect With Me
 
@@ -168,7 +162,7 @@ I'm always interested in learning, exploring new technologies and connecting wit
 
 - **GitHub:** [Koushani5X](https://github.com/Koushani5X)
 - **LinkedIn:** [Koushani Halder](https://www.linkedin.com/in/koushani-halder-483ba93b8)
-- **Email:** [koushanihalder1234@gmail.com](mailto\:koushanihalder1234@gmail.com)
+- **Email:** [koushanihalder1234@gmail.com](mailto:koushanihalder1234@gmail.com)
 
 ---
 
@@ -187,6 +181,4 @@ Third-party libraries and resources remain subject to their respective licences.
 
 ---
 
-\<p align="center">
-&#x20; \<sub>Designed and developed by Koushani Halder\</sub>
-\</p>
+*Designed and developed by Koushani Halder.*
